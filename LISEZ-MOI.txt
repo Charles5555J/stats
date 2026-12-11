@@ -1,0 +1,9 @@
+STATS — Prototype V1
+
+1. Sur Windows, décompresse le ZIP et ouvre index.html dans Chrome ou Edge récent.
+2. Importer une COPIE de Stats.ods sans mot de passe, enregistrée après recalcul complet dans LibreOffice. Ne retire pas la protection de ton original.
+3. Les données sont lues en mémoire, sans réseau ni stockage permanent ; le fichier source est en lecture seule. La fermeture impose un nouvel import.
+4. Pour l’installation iPhone, héberger uniquement ces fichiers (aucune donnée patrimoniale n’est fournie dans ce ZIP) sur un site HTTPS sous ton contrôle. Ouvrir le site dans Safari, Partager > Sur l’écran d’accueil. Le service worker met en cache uniquement l’interface.
+5. L’aperçu privé fourni séparément contient des chiffres de ton ancienne copie de Stats : ne jamais publier ce HTML.
+
+Limites : connexion OneDrive, authentification Microsoft et déchiffrement ODS à développer. Certaines correspondances utilisent les positions de l’ancien Stats ; la nouvelle mise en page nécessite validation. Aucune formule LibreOffice n’est recalculée par l’application. Les graphiques reflètent les valeurs sauvegardées. Les montants manquants sont affichés —. La simulation Popian ne modifie aucun fichier.
